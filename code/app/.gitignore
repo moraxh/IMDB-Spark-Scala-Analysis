@@ -1,0 +1,19 @@
+# SBT
+target/
+project/
+.bsp/
+
+# Scala
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.metals/
+.bloop/
+
+# OS
+.DS_Store
+Thumbs.db
